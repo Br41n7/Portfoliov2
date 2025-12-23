@@ -1,0 +1,7 @@
+{
+  "name": "Full Stack Dev Portfolio",
+  "description": "A stunning, professional portfolio for a Full-Stack Web Developer with 4 years of experience, featuring animations, responsive design, and an integrated Gemini-powered AI assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
